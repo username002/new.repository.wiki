@@ -1,0 +1,1 @@
+this is a custom footer for new.repository
